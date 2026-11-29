@@ -112,9 +112,10 @@ export const pages = [
  ]],
  ['status','Status','A dated snapshot, not a live monitor.',[
   ['Financial services: not launched','Public wallet enrollment, purchases, redemptions, merchant checkout and production financial APIs are unavailable. No mainnet SPC 3 contracts are active through this release.'],
-  ['Test-network checks: passed November 14, 2026','Account-owned Alchemy and Infura endpoints agreed on Base Sepolia finalized block 58794597 at 18:44:58 UTC. Pimlico advertised EntryPoint v0.8. This proves one-time read connectivity and capability reporting, not current uptime or contract admission.'],
-  ['Engineering validation','181 local backend/database/execution integration tests, 39 contract tests and 4 credential-session security tests passed in the November 14 release preparation. Strict typechecking and packaged-service TLS, non-root and paused-state checks passed. These are local engineering results.'],
-  ['Open work','Hosted workload and database upgrades, deployed custody, consumer authorization and recovery, complete gas attribution, production contracts and accountable release acceptance remain outstanding.'],
+  ['Public protocol metadata: live and read-only','On November 28, 2026, health, readiness, monetary policy and master-asset metadata returned HTTP 200. The master registry reported deposits paused and no elected asset. The responses did not enable purchases, withdrawals, or live gas collection.'],
+  ['Base Sepolia settlement: test assets only','On November 25, purchase, redemption and payout receipts were checked on Base Sepolia for a synthetic position. That receipt check did not verify hosted database ingestion or production settlement.'],
+  ['Engineering validation','On November 28, 314 disposable local qualification checks passed. Neither a local result nor test-network activity establishes a mainnet deployment or an accepted customer release.'],
+  ['Open work','Production contracts and providers, hosted settlement and gas accounting, reserve and custody arrangements, customer terms and recovery, and accountable release acceptance remain outstanding.'],
  ]],
  ['download','Download the app','No production app release yet.',[
   ['Availability','There is no official SPC 3 production app download or app-store listing linked by this release. Avoid unofficial downloads and requests for recovery secrets.'],

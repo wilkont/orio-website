@@ -1,5 +1,6 @@
 {
-  "observedAt": "2026-11-14",
+  "observedAt": "2026-11-28",
+  "asOfLabel": "November 28, 2026",
   "financialExecutionEnabled": false,
   "externalReviewRequired": false,
   "items": [
@@ -17,15 +18,15 @@
     },
     {
       "area": "Monetary contracts and ledger",
-      "state": "LOCAL_QUALIFICATION",
-      "evidence": "181 integration tests and 39 contract tests in the recorded baseline",
-      "next": "Deployed code identity, canonical indexing, complete intent adapters and production acceptance"
+      "state": "CANDIDATE_QUALIFICATION",
+      "evidence": "314 checks passed in a disposable local qualification run. Base Sepolia purchase, redemption and payout receipts were verified against a synthetic position on November 25.",
+      "next": "Mainnet deployment, hosted settlement ingestion and reserve-to-ledger reconciliation"
     },
     {
       "area": "RPC and bundler providers",
-      "state": "TESTNET_READS_PASSED",
-      "evidence": "Alchemy/Infura canonical-finality agreement and Pimlico EntryPoint capability observation",
-      "next": "Custom-contract admission, complete network-cost attribution and failure drills"
+      "state": "TESTNET_EVIDENCE_ONLY",
+      "evidence": "Recorded Base Sepolia canonical-finality agreement and an EntryPoint capability observation; no production provider claim",
+      "next": "Production provider admission, network-cost reconciliation and failure drills"
     },
     {
       "area": "Customer authentication and consent",
@@ -46,10 +47,16 @@
       "next": "Actual custody, asset ownership, valuation, obligations and reconciled reserve evidence"
     },
     {
-      "area": "Financial workload and database",
+      "area": "Public protocol metadata",
+      "state": "LIVE_READ_ONLY",
+      "evidence": "Four public HTTPS reads passed on November 28. The master registry reports deposits paused and no elected asset; financial execution is disabled.",
+      "next": "Keep informational availability separate from financial readiness"
+    },
+    {
+      "area": "Hosted financial workload",
       "state": "NOT_QUALIFIED",
-      "evidence": "Historical cloud receipt covers migrations 001/002; later integrations remain separate",
-      "next": "Incremental hosted upgrade, least-privilege access, recoverable backup and restore drill"
+      "evidence": "A working metadata API is not hosted settlement or financial recovery proof",
+      "next": "Verify hosted settlement ingestion, gas accounting, least-privilege operation and recovery"
     },
     {
       "area": "Operating entity and eligibility",
