@@ -112,9 +112,9 @@ export const pages = [
  ]],
  ['status','Status','A dated snapshot, not a live monitor.',[
   ['Financial services: not launched','Public wallet enrollment, purchases, redemptions, merchant checkout and production financial APIs are unavailable. No mainnet SPC 3 contracts are active through this release.'],
-  ['Public protocol metadata: live and read-only','On November 28, 2026, health, readiness, monetary policy and master-asset metadata returned HTTP 200. The master registry reported deposits paused and no elected asset. The responses did not enable purchases, withdrawals, or live gas collection.'],
-  ['Base Sepolia settlement: test assets only','On November 25, purchase, redemption and payout receipts were checked on Base Sepolia for a synthetic position. That receipt check did not verify hosted database ingestion or production settlement.'],
-  ['Engineering validation','On November 28, 314 disposable local qualification checks passed. Neither a local result nor test-network activity establishes a mainnet deployment or an accepted customer release.'],
+  ['Public protocol metadata: live and read-only','On November 29, 2026, the health, readiness and master-asset endpoints responded. The master registry reported deposits paused, no elected asset and financial execution disabled.'],
+  ['Base Sepolia settlement: test assets only','On November 29, two providers independently confirmed matching finalized purchase, redemption and payout receipts for a synthetic position. That receipt check did not verify hosted database ingestion or production settlement.'],
+  ['Hosted replay: not qualified','The private test replay stopped before any import was verified, so the independent ledger audit did not run. The temporary test environment was removed. No mainnet deployment or customer release resulted from this test.'],
   ['Open work','Production contracts and providers, hosted settlement and gas accounting, reserve and custody arrangements, customer terms and recovery, and accountable release acceptance remain outstanding.'],
  ]],
  ['download','Download the app','No production app release yet.',[

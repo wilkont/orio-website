@@ -1,18 +1,18 @@
 {
-  "observedAt": "2026-11-28",
-  "asOfLabel": "November 28, 2026",
+  "observedAt": "2026-11-29",
+  "asOfLabel": "November 29, 2026",
   "financialExecutionEnabled": false,
   "externalReviewRequired": false,
   "items": [
     {"area": "Public information website", "state": "LIVE", "evidence": "ORIO.IO and www; pinned static content, HTTPS and browser checks passed", "next": "Maintain accurate documentation, accessibility and release evidence"},
     {"area": "Monetary policy", "state": "APPROVED", "evidence": "Founder-approved policy orio-final-monetary-2026-11-13-v1", "next": "Apply consistently to the actual production deployment"},
-    {"area": "Monetary contracts and ledger", "state": "CANDIDATE_QUALIFICATION", "evidence": "314 checks passed in a disposable local qualification run. Base Sepolia purchase, redemption and payout receipts were verified against a synthetic position on November 25.", "next": "Mainnet deployment, hosted settlement ingestion and reserve-to-ledger reconciliation"},
+    {"area": "Monetary contracts and ledger", "state": "CANDIDATE_QUALIFICATION", "evidence": "Two Base Sepolia providers independently confirmed matching finalized purchase, redemption and payout receipts for a synthetic test position. This does not verify ingestion into the hosted ledger.", "next": "Mainnet deployment, hosted settlement ingestion and reserve-to-ledger reconciliation"},
     {"area": "RPC and bundler providers", "state": "TESTNET_EVIDENCE_ONLY", "evidence": "Recorded Base Sepolia canonical-finality agreement and an EntryPoint capability observation; no production provider claim", "next": "Production provider admission, network-cost reconciliation and failure drills"},
     {"area": "Customer authentication and consent", "state": "NOT_LAUNCHED", "evidence": "No public SPC 3 account enrollment or signing service is offered", "next": "Qualified identity, authorization, transaction limits, abuse controls and end-to-end customer testing"},
     {"area": "Wallet recovery operations", "state": "PARTIAL", "evidence": "Guardian/delay/revision contract candidate tested locally", "next": "Enrollment, notifications, compromise/estate handling and user-paid execution integration"},
     {"area": "Custody and reserves", "state": "UNVERIFIED", "evidence": "No production SPC 3 reserve value or custody arrangement is asserted", "next": "Actual custody, asset ownership, valuation, obligations and reconciled reserve evidence"},
-    {"area": "Public protocol metadata", "state": "LIVE_READ_ONLY", "evidence": "Four public HTTPS reads passed on November 28. The master registry reports deposits paused and no elected asset; financial execution is disabled.", "next": "Keep informational availability separate from financial readiness"},
-    {"area": "Hosted financial workload", "state": "NOT_QUALIFIED", "evidence": "A working metadata API is not hosted settlement or financial recovery proof", "next": "Verify hosted settlement ingestion, gas accounting, least-privilege operation and recovery"},
+    {"area": "Public protocol metadata", "state": "LIVE_READ_ONLY", "evidence": "The health, readiness and master-asset endpoints responded on November 29. The master registry reported deposits paused, no elected asset and financial execution disabled.", "next": "Keep informational availability separate from financial readiness"},
+    {"area": "Hosted financial workload", "state": "NOT_QUALIFIED", "evidence": "The private test replay stopped before any import was verified. The independent ledger audit did not run, and the temporary test environment was removed.", "next": "Verify hosted settlement ingestion, gas accounting, least-privilege operation and recovery"},
     {"area": "Operating entity and eligibility", "state": "NOT_ESTABLISHED_FOR_LAUNCH", "evidence": "Brand publication does not establish jurisdiction-specific financial service availability", "next": "Confirmed operating entity, supported jurisdictions, applicable requirements and customer terms/privacy disclosures"},
     {"area": "Financial release acceptance", "state": "NOT_ACCEPTED", "evidence": "Financial execution is disabled; no acceptance signature is fabricated", "next": "Release-bound accountable legal, security, custody, financial and operations acceptance; outside review is advisory"}
   ]
