@@ -1,6 +1,6 @@
 {
-  "observedAt": "2026-11-29",
-  "asOfLabel": "November 29, 2026",
+  "observedAt": "2026-12-07",
+  "asOfLabel": "December 7, 2026",
   "financialExecutionEnabled": false,
   "externalReviewRequired": false,
   "items": [
@@ -18,9 +18,9 @@
     },
     {
       "area": "Monetary contracts and ledger",
-      "state": "CANDIDATE_QUALIFICATION",
-      "evidence": "Two Base Sepolia providers independently confirmed matching finalized purchase, redemption and payout receipts for a synthetic test position. This does not verify ingestion into the hosted ledger.",
-      "next": "Mainnet deployment, hosted settlement ingestion and reserve-to-ledger reconciliation"
+      "state": "TESTNET_VERIFIED",
+      "evidence": "Two Base Sepolia providers agreed on the finalized purchase, redemption and payout. The hosted ledger reconciled all three entries, and repeating the payout created no second entry.",
+      "next": "Qualify the exact production deployment, settlement ingestion and reserve-to-ledger reconciliation"
     },
     {
       "area": "RPC and bundler providers",
@@ -54,9 +54,9 @@
     },
     {
       "area": "Hosted financial workload",
-      "state": "NOT_QUALIFIED",
-      "evidence": "The private test replay stopped before any import was verified. The independent ledger audit did not run, and the temporary test environment was removed.",
-      "next": "Verify hosted settlement ingestion, gas accounting, least-privilege operation and recovery"
+      "state": "SETTLEMENT_TESTNET_VERIFIED",
+      "evidence": "An independent audit verified the private AWS replay against finalized Base Sepolia events. AWS confirmed removal of the disposable worker, database and network after the audit.",
+      "next": "Verify production settlement, gas accounting, operational permissions and recovery"
     },
     {
       "area": "Operating entity and eligibility",

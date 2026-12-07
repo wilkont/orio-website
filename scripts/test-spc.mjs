@@ -54,17 +54,18 @@ test('whitepaper PDF, published source and launch disclosures agree',async()=>{
  assert.ok(manifest.pages>=15&&manifest.wordCount>=6000);
  assert.equal(source.financialExecutionEnabled,false);
  assert.equal(readiness.financialExecutionEnabled,false);
- assert.equal(readiness.observedAt,'2026-11-29');
- assert.equal(readiness.items.find(x=>x.area==='Hosted financial workload')?.state,'NOT_QUALIFIED');
+ assert.equal(readiness.observedAt,'2026-12-07');
+ assert.equal(readiness.items.find(x=>x.area==='Hosted financial workload')?.state,'SETTLEMENT_TESTNET_VERIFIED');
+ assert.equal(readiness.items.find(x=>x.area==='Financial release acceptance')?.state,'NOT_ACCEPTED');
  assert.equal((await read('release.json')).readinessSnapshotDate,readiness.observedAt);
  const [home,status,matrix]=await Promise.all(['index.html','status/index.html','launch-readiness/index.html']
   .map(name=>readFile(path.join(root,name),'utf8')));
- assert.match(home,/Engineering snapshot: November 29, 2026/);
- assert.match(home,/Hosted database ingestion was not established/);
+ assert.match(home,/Engineering snapshot: December 7, 2026/);
+ assert.match(home,/A repeated payout created no second entry/);
  assert.match(status,/deposits paused, no elected asset and financial execution disabled/);
- assert.match(status,/did not verify hosted database ingestion or production settlement/);
- assert.match(status,/independent ledger audit did not run/);
- assert.match(matrix,/Updated November 29, 2026/);
+ assert.match(status,/a payout replay returned the original entry/);
+ assert.match(status,/AWS confirmed removal of the disposable environment/);
+ assert.match(matrix,/Updated December 7, 2026/);
  assert.match(matrix,/LIVE READ ONLY/);
  assert.ok(JSON.stringify(source).includes('Stablecoins in African Mobile Payments'));
  const paper=await readFile(path.join(root,'whitepaper/index.html'),'utf8');

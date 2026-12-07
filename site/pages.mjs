@@ -113,8 +113,8 @@ export const pages = [
  ['status','Status','A dated snapshot, not a live monitor.',[
   ['Financial services: not launched','Public wallet enrollment, purchases, redemptions, merchant checkout and production financial APIs are unavailable. No mainnet SPC 3 contracts are active through this release.'],
   ['Public protocol metadata: live and read-only','On November 29, 2026, the health, readiness and master-asset endpoints responded. The master registry reported deposits paused, no elected asset and financial execution disabled.'],
-  ['Base Sepolia settlement: test assets only','On November 29, two providers independently confirmed matching finalized purchase, redemption and payout receipts for a synthetic position. That receipt check did not verify hosted database ingestion or production settlement.'],
-  ['Hosted replay: not qualified','The private test replay stopped before any import was verified, so the independent ledger audit did not run. The temporary test environment was removed. No mainnet deployment or customer release resulted from this test.'],
+  ['Base Sepolia settlement with test assets','On December 7, two providers agreed on the finalized purchase, redemption and payout. A simulated repeat claim was rejected by the contract on both providers.'],
+  ['Hosted testnet replay passed','The private AWS worker imported all three settlements. An independent ledger audit reconciled the balances and confirmed that a payout replay returned the original entry. AWS confirmed removal of the disposable environment after the audit.'],
   ['Open work','Production contracts and providers, hosted settlement and gas accounting, reserve and custody arrangements, customer terms and recovery, and accountable release acceptance remain outstanding.'],
  ]],
  ['download','Download the app','No production app release yet.',[
