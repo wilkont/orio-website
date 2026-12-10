@@ -112,9 +112,10 @@ export const pages = [
  ]],
  ['status','Status','A dated snapshot, not a live monitor.',[
   ['Financial services: not launched','Public wallet enrollment, purchases, redemptions, merchant checkout and production financial APIs are unavailable. No mainnet SPC 3 contracts are active through this release.'],
-  ['Public protocol metadata: live and read-only','On November 29, 2026, the health, readiness and master-asset endpoints responded. The master registry reported deposits paused, no elected asset and financial execution disabled.'],
+  ['Public protocol metadata: live and read-only','On December 9, 2026, the master-asset endpoint reported deposits paused, no elected asset and financial execution disabled.'],
   ['Base Sepolia settlement with test assets','On December 7, two providers agreed on the finalized purchase, redemption and payout. A simulated repeat claim was rejected by the contract on both providers.'],
   ['Hosted testnet replay passed','The private AWS worker imported all three settlements. An independent ledger audit reconciled the balances and confirmed that a payout replay returned the original entry. AWS confirmed removal of the disposable environment after the audit.'],
+  ['Production ledger recovery drill','On December 9, an encrypted restore matched the paused production ledger checkpoint. AWS confirmed removal of the disposable recovery resources. Hosted financial operations remain disabled.'],
   ['Open work','Production contracts and providers, hosted settlement and gas accounting, reserve and custody arrangements, customer terms and recovery, and accountable release acceptance remain outstanding.'],
  ]],
  ['download','Download the app','No production app release yet.',[

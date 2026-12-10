@@ -1,6 +1,6 @@
 {
-  "observedAt": "2026-12-07",
-  "asOfLabel": "December 7, 2026",
+  "observedAt": "2026-12-09",
+  "asOfLabel": "December 9, 2026",
   "financialExecutionEnabled": false,
   "externalReviewRequired": false,
   "items": [
@@ -49,14 +49,20 @@
     {
       "area": "Public protocol metadata",
       "state": "LIVE_READ_ONLY",
-      "evidence": "The health, readiness and master-asset endpoints responded on November 29. The master registry reported deposits paused, no elected asset and financial execution disabled.",
+      "evidence": "The December 9 master-asset response reported deposits paused, no elected asset and financial execution disabled.",
       "next": "Keep informational availability separate from financial readiness"
     },
     {
       "area": "Hosted financial workload",
       "state": "SETTLEMENT_TESTNET_VERIFIED",
       "evidence": "An independent audit verified the private AWS replay against finalized Base Sepolia events. AWS confirmed removal of the disposable worker, database and network after the audit.",
-      "next": "Verify production settlement, gas accounting, operational permissions and recovery"
+      "next": "Verify production settlement, hosted gas accounting and operational permissions on the authorized deployment"
+    },
+    {
+      "area": "Production ledger recovery",
+      "state": "RESTORE_DRILL_VERIFIED",
+      "evidence": "On December 9 the encrypted restore matched the paused source ledger checkpoint. Temporary recovery resources were removed.",
+      "next": "Qualify recovery for the deployed settlement and gas services"
     },
     {
       "area": "Operating entity and eligibility",
